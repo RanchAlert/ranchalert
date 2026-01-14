@@ -1,0 +1,6 @@
+.venv/
+*.egg-info
+dist/
+ranchalert/ranchalert-ui/
+.python-version
+__pycache__
